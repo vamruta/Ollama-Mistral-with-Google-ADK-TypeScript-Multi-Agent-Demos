@@ -80,7 +80,7 @@ Prompt: `Plan a 3-day trip to Kyoto, Japan.` Three agents run in order: places, 
 
 Prompt: `I'm planning a trip to Lisbon, Portugal in October.` The three researchers run in parallel, each calling the `web_lookup` (Wikipedia) tool. The synthesis agent then combines their results into one briefing. The coloured avatars are the different parallel agents.
 
-![agent3 parallel research with web_lookup tool calls and final Lisbon trip briefing using Parallel-workflow](docs/Parallel-workflow.png)
+![agent3 parallel research with web_lookup tool calls and final Lisbon trip briefing using Parallel-workflow](docs/Parallel-workflow.jpeg)
 
 ## Changing the Model or Host
 
