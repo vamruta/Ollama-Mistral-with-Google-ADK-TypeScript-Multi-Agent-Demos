@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Environment variables / secrets (e.g. OLLAMA_API_KEY)
+.env
+.env.*
+!.env.example
+
+# ADK build/cache output
+.adk/
+dist/
+build/
+*.tsbuildinfo
+
+# Local session databases created by adk web
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/

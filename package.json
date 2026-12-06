@@ -1,0 +1,21 @@
+{
+  "name": "adk-ollama-multi-agent-demos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@google/adk": "0.6.1",
+    "@google/genai": "latest",
+    "@yagolopez/adk-utils": "0.2.7",
+    "ai": "latest",
+    "ollama": "latest",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@google/adk-devtools": "0.6.1",
+    "typescript": "^5.6.0"
+  },
+  "overrides": {
+    "@opentelemetry/api": "1.9.0"
+  }
+}
